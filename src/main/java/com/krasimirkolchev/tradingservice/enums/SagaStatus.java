@@ -1,0 +1,17 @@
+package com.krasimirkolchev.tradingservice.enums;
+
+public enum SagaStatus {
+    CREATED,
+    FUNDS_RESERVED,
+    EXECUTION_CLAIMED,
+    RESERVATION_FAILED,
+    PRICE_VALIDATED,
+    STALE_PRICE,
+    EXECUTING,
+    AWAITING_SETTLEMENT,
+    EXECUTION_FAILED,
+    COMPENSATING,
+    WAITING_COMPENSATION_CONFIRMATION,
+    COMPENSATED,
+    COMPLETED
+}

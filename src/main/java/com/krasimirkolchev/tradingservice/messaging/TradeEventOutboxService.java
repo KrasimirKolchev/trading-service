@@ -27,7 +27,6 @@ public class TradeEventOutboxService {
         this.objectMapper = objectMapper;
     }
 
-    @Transactional
     public void save(TradeEvent event) {
         try {
             String payload = objectMapper.writeValueAsString(event);
